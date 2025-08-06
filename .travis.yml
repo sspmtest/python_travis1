@@ -1,0 +1,6 @@
+dist: focal
+language: python
+python:
+  - "3.8"
+script: echo "Travis CI"
+install: skip
